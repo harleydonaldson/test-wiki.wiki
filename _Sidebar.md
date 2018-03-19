@@ -4,4 +4,5 @@
 [[Templates]]
 # General inlight stuff
 [[People]]
+
 [[Around the office]]
