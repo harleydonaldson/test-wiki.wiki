@@ -9,6 +9,8 @@
 [[Templates]]
 
 # General inlight stuff
-[[People]]
+[[Who's who|People]]
+
+[[Our values|Values]]
 
 [[Around the office]]
