@@ -1,5 +1,5 @@
 # Process & tools
-[[Tools listing]]
+[[Tools listing|Tools]]
 
 [[7 Sheets]]
 
