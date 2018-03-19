@@ -2,6 +2,6 @@
 
 ## contents
 * [[People|people]]
-* Tools
+* [[Tools]]
 * Around the office
 * Good to know
