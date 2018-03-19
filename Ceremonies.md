@@ -5,3 +5,7 @@
 * [[Quarterly update]] — 
 * [[Sales]] — Upcoming opportinities
 * [[Scheduling]] — In train work and people
+
+# Project
+[[7 sheets]] — Capture opportunity & equalise knowledge
+[[Team briefing/kickoff|kickoff]] — 
