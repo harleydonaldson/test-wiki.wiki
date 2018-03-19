@@ -1,4 +1,4 @@
-# Processes and tools
+# Process & tools
 [[Tools listing]]
 
 [[7 Sheets]]
