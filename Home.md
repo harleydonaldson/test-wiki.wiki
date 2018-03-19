@@ -1,7 +1,7 @@
 # Welcome to the test-wiki wiki!
 
 ## contents
-* People
+* [[People|people]]
 * Tools
 * Around the office
 * Good to know
