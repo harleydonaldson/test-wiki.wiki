@@ -1,3 +1,5 @@
+[[home]]
+
 # Process & tools
 [[Tools listing|Tools]]
 
