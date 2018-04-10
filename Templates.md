@@ -3,6 +3,9 @@
 - Base SOW
 
 # Design resources
+- Font repo
+- Standard wireframing kit
+- Image library
 
 # Dev resources
 
