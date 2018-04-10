@@ -11,6 +11,7 @@
 
 # Resources
 [[Templates]]
+[[Suppliers]]
 
 # General inlight stuff
 [[Who's who|People]]
