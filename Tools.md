@@ -11,5 +11,5 @@
 * Sketch (Primary design tool)
 * Abstract (Versioning and storage of Sketch files)
 * Invision (Page structure and flows, prototyping)
-* Zeplin (Component spec and page handover)
+* Zeplin (Component spec and dev handover)
 
